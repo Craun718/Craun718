@@ -4,6 +4,12 @@
 
 你好！こんいちは！Bonjour！Hello!
 
+🌍 I currently work in WebGIS and geospatial technologies.
+
+🛰️ I’m exploring solutions for oblique photogrammetry and 3D Gaussian Splatting.
+
+🤖 I’m also interested in automation and AI agent engineering.
+
 <div style="display: flex; gap: 8px; align-items: center; justify-content: center;">
 <img src="https://github-stats-extended.vercel.app/api?username=Craun718&theme=codeSTACKr&card_width=450" />
 <img src="https://github-stats-extended.vercel.app/api/wakatime?username=natsukawa&layout=compact&langs_count=6"/>
