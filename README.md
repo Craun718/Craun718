@@ -2,7 +2,7 @@
 
 <a href="https://wakatime.com/@096802bc-5540-4a42-befb-a0b1cca8a1a8"><img src="https://wakatime.com/badge/user/096802bc-5540-4a42-befb-a0b1cca8a1a8.svg" alt="Total time coded since Mar 27 2023" /></a>
 
-你好！こんいちは！Bonjour！Hello!
+Hello! こんいちは！Bonjour！
 
 🌍 I currently work in WebGIS and geospatial technologies.
 
